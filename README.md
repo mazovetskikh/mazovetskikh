@@ -1,10 +1,7 @@
-# Hi, I'm Valeriia
-
+# Hi, I'm Valeriia 
 ### Junior Data Analyst | Product Analytics
 
 I use SQL, BigQuery and Tableau to analyse user retention, conversion funnels and revenue.
-
----
 
 ## Featured Projects
 <a href="https://github.com/mazovetskikh/cohort-retention-sql-sheets"><img src="https://img.shields.io/badge/COHORT%20RETENTION%20%E2%80%93%20SQL%20%2B%20SHEETS-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"></a>
