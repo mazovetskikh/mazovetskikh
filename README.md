@@ -6,6 +6,13 @@ I use SQL, BigQuery and Tableau to analyse user retention, conversion funnels an
 
 ---
 
+## Featured Projects
+<a href="https://github.com/mazovetskikh/cohort-retention-sql-sheets"><img src="https://img.shields.io/badge/COHORT%20RETENTION%20%E2%80%93%20SQL%20%2B%20SHEETS-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"></a>
+<a href="https://github.com/mazovetskikh/bigquery-ga4-analysis"><img src="https://img.shields.io/badge/GA4%20FUNNEL%20%E2%80%93%20BIGQUERY-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white"></a>
+<a href="https://github.com/mazovetskikh/tableau-business-insights"><img src="https://img.shields.io/badge/TABLEAU%20%E2%80%93%20REVENUE%20%26%20USERS-005C9F?style=for-the-badge&logo=tableau&logoColor=white"></a>
+
+---
+
 ## Tech Stack
 
 **BI & Visualisation:** Tableau, Power BI, Looker Studio, Google Sheets, Excel
@@ -17,13 +24,6 @@ I use SQL, BigQuery and Tableau to analyse user retention, conversion funnels an
 **Languages:** SQL (PostgreSQL, BigQuery), Python (pandas, NumPy, matplotlib, seaborn)
 
 **Analytics Tools:** Amplitude, Google Analytics, Google Tag Manager
-
----
-
-## Featured Projects
-<a href="https://github.com/mazovetskikh/cohort-retention-sql-sheets"><img src="https://img.shields.io/badge/COHORT%20RETENTION%20%E2%80%93%20SQL%20%2B%20SHEETS-34A853?style=for-the-badge&logo=googlesheets&logoColor=white"></a>
-<a href="https://github.com/mazovetskikh/bigquery-ga4-analysis"><img src="https://img.shields.io/badge/GA4%20FUNNEL%20%E2%80%93%20BIGQUERY-4285F4?style=for-the-badge&logo=googlebigquery&logoColor=white"></a>
-<a href="https://github.com/mazovetskikh/tableau-business-insights"><img src="https://img.shields.io/badge/TABLEAU%20%E2%80%93%20REVENUE%20%26%20USERS-005C9F?style=for-the-badge&logo=tableau&logoColor=white"></a>
 
 ---
 
