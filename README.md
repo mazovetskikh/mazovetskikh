@@ -1,8 +1,8 @@
 # Hi, I'm Valeriia
 
-### Data Analyst | SQL · Python · Tableau · Power BI · BigQuery
+### Junior Data Analyst | Product Analytics
 
-I turn raw data into clear, actionable insights — from writing complex SQL queries and building cohort analyses to designing interactive BI dashboards
+I use SQL, BigQuery and Tableau to analyse user retention, conversion funnels and revenue.
 
 ---
 
@@ -31,17 +31,9 @@ I turn raw data into clear, actionable insights — from writing complex SQL que
 
 - Write complex SQL queries across PostgreSQL and BigQuery — JOINs, CTEs, window functions, subqueries
 - Build cohort analyses and retention models to understand user behaviour over time
-- Design interactive Tableau and Power BI dashboards with clear business narratives
+- Design interactive Tableau dashboards with clear business narratives
 - Analyse funnels, conversion rates, and product metrics using GA4 and Amplitude
 - Clean and transform messy datasets in Python using pandas and visualise findings with matplotlib and seaborn
-
----
-
-## Currently Working On
-
-- Deepening Power BI skills: multi-page business reports, DAX measures and star schema modelling
-- Probability, statistics and A/B testing, including statistical significance
-- Building a new pet project on open data
 
 ---
 
